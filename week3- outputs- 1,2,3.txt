@@ -1,0 +1,119 @@
+DECODELABS OUTPUTS:
+==================================================
+TASK 1: DATASET UNDERSTANDING
+==================================================
+Dataset Shape:
+(10000, 8)
+
+Columns:
+Index(['study_hours', 'attendance', 'sleep_hours', 'internet_usage',
+       'assignments_completed', 'previous_score', 'exam_score',
+       'placement_status'],
+      dtype='str')
+
+Data Types:
+study_hours                int64
+attendance                 int64
+sleep_hours                int64
+internet_usage             int64
+assignments_completed      int64
+previous_score             int64
+exam_score               float64
+placement_status             str
+dtype: object
+
+Dataset Info:
+<class 'pandas.DataFrame'>
+RangeIndex: 10000 entries, 0 to 9999
+Data columns (total 8 columns):
+ #   Column                 Non-Null Count  Dtype  
+---  ------                 --------------  -----  
+ 0   study_hours            10000 non-null  int64  
+ 1   attendance             10000 non-null  int64  
+ 2   sleep_hours            10000 non-null  int64  
+ 3   internet_usage         10000 non-null  int64  
+ 4   assignments_completed  10000 non-null  int64  
+ 5   previous_score         10000 non-null  int64  
+ 6   exam_score             10000 non-null  float64
+ 7   placement_status       10000 non-null  str    
+dtypes: float64(1), int64(6), str(1)
+memory usage: 625.1 KB
+None
+
+Missing Values:
+study_hours              0
+attendance               0
+sleep_hours              0
+internet_usage           0
+assignments_completed    0
+previous_score           0
+exam_score               0
+placement_status         0
+dtype: int64
+
+==================================================
+TASK 2 : DATA CLEANING & PREPROCESSING
+==================================================
+Before Cleaning: (10000, 8)
+
+Missing Values:
+study_hours              0
+attendance               0
+sleep_hours              0
+internet_usage           0
+assignments_completed    0
+previous_score           0
+exam_score               0
+placement_status         0
+dtype: int64
+
+After Cleaning: (10000, 8)
+
+Remaining Missing Values:
+study_hours              0
+attendance               0
+sleep_hours              0
+internet_usage           0
+assignments_completed    0
+previous_score           0
+exam_score               0
+placement_status         0
+dtype: int64
+
+Dataset Cleaned Successfully!
+
+==================================================
+TASK 3 : EXPLORATORY DATA ANALYSIS (EDA)
+==================================================
+        study_hours   attendance  ...  previous_score    exam_score
+count  10000.000000  10000.00000  ...     10000.00000  10000.000000
+mean       5.989600     69.88460  ...        64.91100     86.704207
+std        3.163589     17.61653  ...        17.50302     15.058383
+min        1.000000     40.00000  ...        35.00000     26.670000
+25%        3.000000     55.00000  ...        50.00000     76.727500
+50%        6.000000     70.00000  ...        65.00000     92.120000
+75%        9.000000     85.00000  ...        80.00000    100.000000
+max       11.000000    100.00000  ...        95.00000    100.000000
+
+[8 rows x 7 columns]
+
+Average Study Hours:
+5.9896
+
+Average Attendance:
+69.8846
+
+Average Exam Score:
+86.70420700000001
+
+Placement Status Count:
+placement_status
+Placed        8356
+Not Placed    1644
+Name: count, dtype: int64
+
+Highest Exam Score:
+100.0
+
+Lowest Exam Score:
+26.67
